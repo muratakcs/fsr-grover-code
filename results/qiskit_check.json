@@ -1,0 +1,1698 @@
+{
+ "trivium": {
+  "S0": {
+   "ours": {
+    "width": 547,
+    "cx": 62308,
+    "t": 54488,
+    "clifford_1q": 16066,
+    "measurements": 0,
+    "gates": 132862,
+    "t_depth": 10020,
+    "depth": 30206
+   },
+   "qiskit": {
+    "width": 547,
+    "cx": 62308,
+    "t": 54488,
+    "clifford_1q": 16066,
+    "measurements": 0,
+    "gates": 132862,
+    "t_depth": 10020,
+    "depth": 30206
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 467,
+    "cx": 62148,
+    "t": 54488,
+    "clifford_1q": 16066,
+    "measurements": 0,
+    "gates": 132702,
+    "t_depth": 10020,
+    "depth": 30204
+   },
+   "qiskit": {
+    "width": 467,
+    "cx": 62148,
+    "t": 54488,
+    "clifford_1q": 16066,
+    "measurements": 0,
+    "gates": 132702,
+    "t_depth": 10020,
+    "depth": 30204
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 467,
+    "cx": 57988,
+    "t": 50652,
+    "clifford_1q": 15194,
+    "measurements": 0,
+    "gates": 123834,
+    "t_depth": 9924,
+    "depth": 29014
+   },
+   "qiskit": {
+    "width": 467,
+    "cx": 57988,
+    "t": 50652,
+    "clifford_1q": 15194,
+    "measurements": 0,
+    "gates": 123834,
+    "t_depth": 9924,
+    "depth": 29014
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 467,
+    "cx": 55174,
+    "t": 47838,
+    "clifford_1q": 14390,
+    "measurements": 0,
+    "gates": 117402,
+    "t_depth": 9409,
+    "depth": 27364
+   },
+   "qiskit": {
+    "width": 467,
+    "cx": 55174,
+    "t": 47838,
+    "clifford_1q": 14390,
+    "measurements": 0,
+    "gates": 117402,
+    "t_depth": 9409,
+    "depth": 27364
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 466,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 4678,
+    "depth": 41239
+   },
+   "qiskit": {
+    "width": 466,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 4678,
+    "depth": 41239
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 466,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 4678,
+    "depth": 41239
+   },
+   "qiskit": {
+    "width": 466,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 4678,
+    "depth": 41239
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 534,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 2412,
+    "depth": 24521
+   },
+   "qiskit": {
+    "width": 534,
+    "cx": 80686,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 154754,
+    "t_depth": 2412,
+    "depth": 24521
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 657,
+    "cx": 94022,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 168090,
+    "t_depth": 1206,
+    "depth": 23315
+   },
+   "qiskit": {
+    "width": 657,
+    "cx": 94022,
+    "t": 26672,
+    "clifford_1q": 47396,
+    "measurements": 6668,
+    "gates": 168090,
+    "t_depth": 1206,
+    "depth": 23315
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 3840,
+    "cx": 58261,
+    "t": 13668,
+    "clifford_1q": 24639,
+    "measurements": 3417,
+    "gates": 96568,
+    "t_depth": 42,
+    "depth": 791
+   },
+   "qiskit": {
+    "width": 3840,
+    "cx": 58261,
+    "t": 13668,
+    "clifford_1q": 24639,
+    "measurements": 3417,
+    "gates": 96568,
+    "t_depth": 42,
+    "depth": 791
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 381,
+    "cx": 61158,
+    "t": 53498,
+    "clifford_1q": 16388,
+    "measurements": 0,
+    "gates": 131044,
+    "t_depth": 10028,
+    "depth": 30224
+   },
+   "qiskit": {
+    "width": 381,
+    "cx": 61158,
+    "t": 53498,
+    "clifford_1q": 16388,
+    "measurements": 0,
+    "gates": 131044,
+    "t_depth": 10028,
+    "depth": 30224
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 381,
+    "cx": 80192,
+    "t": 27342,
+    "clifford_1q": 47222,
+    "measurements": 6502,
+    "gates": 154756,
+    "t_depth": 4768,
+    "depth": 41345
+   },
+   "qiskit": {
+    "width": 381,
+    "cx": 80192,
+    "t": 27342,
+    "clifford_1q": 47222,
+    "measurements": 6502,
+    "gates": 154756,
+    "t_depth": 4768,
+    "depth": 41345
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 381,
+    "cx": 80192,
+    "t": 27342,
+    "clifford_1q": 47222,
+    "measurements": 6502,
+    "gates": 154756,
+    "t_depth": 12686,
+    "depth": 112820
+   },
+   "qiskit": {
+    "width": 381,
+    "cx": 80192,
+    "t": 27342,
+    "clifford_1q": 47222,
+    "measurements": 6502,
+    "gates": 154756,
+    "t_depth": 12686,
+    "depth": 112820
+   },
+   "match": true
+  }
+ },
+ "kreyvium": {
+  "S0": {
+   "ours": {
+    "width": 819,
+    "cx": 71238,
+    "t": 57848,
+    "clifford_1q": 17608,
+    "measurements": 0,
+    "gates": 146694,
+    "t_depth": 10414,
+    "depth": 34050
+   },
+   "qiskit": {
+    "width": 819,
+    "cx": 71238,
+    "t": 57848,
+    "clifford_1q": 17608,
+    "measurements": 0,
+    "gates": 146694,
+    "t_depth": 10414,
+    "depth": 34050
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 819,
+    "cx": 71238,
+    "t": 57848,
+    "clifford_1q": 17608,
+    "measurements": 0,
+    "gates": 146694,
+    "t_depth": 10414,
+    "depth": 34050
+   },
+   "qiskit": {
+    "width": 819,
+    "cx": 71238,
+    "t": 57848,
+    "clifford_1q": 17608,
+    "measurements": 0,
+    "gates": 146694,
+    "t_depth": 10414,
+    "depth": 34050
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 691,
+    "cx": 64640,
+    "t": 54180,
+    "clifford_1q": 18054,
+    "measurements": 0,
+    "gates": 136874,
+    "t_depth": 10414,
+    "depth": 32056
+   },
+   "qiskit": {
+    "width": 691,
+    "cx": 64640,
+    "t": 54180,
+    "clifford_1q": 18054,
+    "measurements": 0,
+    "gates": 136874,
+    "t_depth": 10414,
+    "depth": 32056
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 691,
+    "cx": 61826,
+    "t": 51366,
+    "clifford_1q": 17178,
+    "measurements": 0,
+    "gates": 130370,
+    "t_depth": 9898,
+    "depth": 30371
+   },
+   "qiskit": {
+    "width": 691,
+    "cx": 61826,
+    "t": 51366,
+    "clifford_1q": 17178,
+    "measurements": 0,
+    "gates": 130370,
+    "t_depth": 9898,
+    "depth": 30371
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 4920,
+    "depth": 43321
+   },
+   "qiskit": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 4920,
+    "depth": 43321
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 4920,
+    "depth": 43321
+   },
+   "qiskit": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 4920,
+    "depth": 43321
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 2534,
+    "depth": 27920
+   },
+   "qiskit": {
+    "width": 690,
+    "cx": 88298,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 168634,
+    "t_depth": 2534,
+    "depth": 27920
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 813,
+    "cx": 102450,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 182786,
+    "t_depth": 1270,
+    "depth": 26654
+   },
+   "qiskit": {
+    "width": 813,
+    "cx": 102450,
+    "t": 28304,
+    "clifford_1q": 52032,
+    "measurements": 7076,
+    "gates": 182786,
+    "t_depth": 1270,
+    "depth": 26654
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 4220,
+    "cx": 64973,
+    "t": 14676,
+    "clifford_1q": 28183,
+    "measurements": 3669,
+    "gates": 107832,
+    "t_depth": 46,
+    "depth": 865
+   },
+   "qiskit": {
+    "width": 4220,
+    "cx": 64973,
+    "t": 14676,
+    "clifford_1q": 28183,
+    "measurements": 3669,
+    "gates": 107832,
+    "t_depth": 46,
+    "depth": 865
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 685,
+    "cx": 69672,
+    "t": 56282,
+    "clifford_1q": 18122,
+    "measurements": 0,
+    "gates": 144076,
+    "t_depth": 10424,
+    "depth": 34080
+   },
+   "qiskit": {
+    "width": 685,
+    "cx": 69672,
+    "t": 56282,
+    "clifford_1q": 18122,
+    "measurements": 0,
+    "gates": 144076,
+    "t_depth": 10424,
+    "depth": 34080
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 557,
+    "cx": 87516,
+    "t": 29358,
+    "clifford_1q": 51762,
+    "measurements": 6814,
+    "gates": 168636,
+    "t_depth": 5011,
+    "depth": 43423
+   },
+   "qiskit": {
+    "width": 557,
+    "cx": 87516,
+    "t": 29358,
+    "clifford_1q": 51762,
+    "measurements": 6814,
+    "gates": 168636,
+    "t_depth": 5011,
+    "depth": 43423
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 557,
+    "cx": 87516,
+    "t": 29358,
+    "clifford_1q": 51762,
+    "measurements": 6814,
+    "gates": 168636,
+    "t_depth": 13215,
+    "depth": 117836
+   },
+   "qiskit": {
+    "width": 557,
+    "cx": 87516,
+    "t": 29358,
+    "clifford_1q": 51762,
+    "measurements": 6814,
+    "gates": 168636,
+    "t_depth": 13215,
+    "depth": 117836
+   },
+   "match": true
+  }
+ },
+ "grainv1": {
+  "S0": {
+   "ours": {
+    "width": 419,
+    "cx": 247732,
+    "t": 270144,
+    "clifford_1q": 77706,
+    "measurements": 0,
+    "gates": 595582,
+    "t_depth": 117174,
+    "depth": 305840
+   },
+   "qiskit": {
+    "width": 419,
+    "cx": 247732,
+    "t": 270144,
+    "clifford_1q": 77706,
+    "measurements": 0,
+    "gates": 595582,
+    "t_depth": 117174,
+    "depth": 305840
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 339,
+    "cx": 247572,
+    "t": 270144,
+    "clifford_1q": 77706,
+    "measurements": 0,
+    "gates": 595422,
+    "t_depth": 117174,
+    "depth": 305838
+   },
+   "qiskit": {
+    "width": 339,
+    "cx": 247572,
+    "t": 270144,
+    "clifford_1q": 77706,
+    "measurements": 0,
+    "gates": 595422,
+    "t_depth": 117174,
+    "depth": 305838
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 339,
+    "cx": 220918,
+    "t": 240044,
+    "clifford_1q": 69334,
+    "measurements": 0,
+    "gates": 530296,
+    "t_depth": 104377,
+    "depth": 273330
+   },
+   "qiskit": {
+    "width": 339,
+    "cx": 220918,
+    "t": 240044,
+    "clifford_1q": 69334,
+    "measurements": 0,
+    "gates": 530296,
+    "t_depth": 104377,
+    "depth": 273330
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 339,
+    "cx": 210796,
+    "t": 228858,
+    "clifford_1q": 66138,
+    "measurements": 0,
+    "gates": 505792,
+    "t_depth": 99578,
+    "depth": 260942
+   },
+   "qiskit": {
+    "width": 339,
+    "cx": 210796,
+    "t": 228858,
+    "clifford_1q": 66138,
+    "measurements": 0,
+    "gates": 505792,
+    "t_depth": 99578,
+    "depth": 260942
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 338,
+    "cx": 156480,
+    "t": 58848,
+    "clifford_1q": 103732,
+    "measurements": 14712,
+    "gates": 319060,
+    "t_depth": 8252,
+    "depth": 52429
+   },
+   "qiskit": {
+    "width": 338,
+    "cx": 156480,
+    "t": 58848,
+    "clifford_1q": 103732,
+    "measurements": 14712,
+    "gates": 319060,
+    "t_depth": 8252,
+    "depth": 52429
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 338,
+    "cx": 141522,
+    "t": 52200,
+    "clifford_1q": 92098,
+    "measurements": 13050,
+    "gates": 285820,
+    "t_depth": 7020,
+    "depth": 46180
+   },
+   "qiskit": {
+    "width": 338,
+    "cx": 141522,
+    "t": 52200,
+    "clifford_1q": 92098,
+    "measurements": 13050,
+    "gates": 285820,
+    "t_depth": 7020,
+    "depth": 46180
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 673,
+    "cx": 141684,
+    "t": 52272,
+    "clifford_1q": 92224,
+    "measurements": 13068,
+    "gates": 286180,
+    "t_depth": 3650,
+    "depth": 34117
+   },
+   "qiskit": {
+    "width": 673,
+    "cx": 141684,
+    "t": 52272,
+    "clifford_1q": 92224,
+    "measurements": 13068,
+    "gates": 286180,
+    "t_depth": 3650,
+    "depth": 34117
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 748,
+    "cx": 167820,
+    "t": 52272,
+    "clifford_1q": 92224,
+    "measurements": 13068,
+    "gates": 312316,
+    "t_depth": 2109,
+    "depth": 34359
+   },
+   "qiskit": {
+    "width": 748,
+    "cx": 167820,
+    "t": 52272,
+    "clifford_1q": 92224,
+    "measurements": 13068,
+    "gates": 312316,
+    "t_depth": 2109,
+    "depth": 34359
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 6862,
+    "cx": 96859,
+    "t": 26468,
+    "clifford_1q": 47067,
+    "measurements": 6617,
+    "gates": 170394,
+    "t_depth": 225,
+    "depth": 12468
+   },
+   "qiskit": {
+    "width": 6862,
+    "cx": 96859,
+    "t": 26468,
+    "clifford_1q": 47067,
+    "measurements": 6617,
+    "gates": 170394,
+    "t_depth": 225,
+    "depth": 12468
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 254,
+    "cx": 246582,
+    "t": 269154,
+    "clifford_1q": 78028,
+    "measurements": 0,
+    "gates": 593764,
+    "t_depth": 117224,
+    "depth": 305970
+   },
+   "qiskit": {
+    "width": 254,
+    "cx": 246582,
+    "t": 269154,
+    "clifford_1q": 78028,
+    "measurements": 0,
+    "gates": 593764,
+    "t_depth": 117224,
+    "depth": 305970
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 262,
+    "cx": 141028,
+    "t": 52870,
+    "clifford_1q": 91924,
+    "measurements": 12884,
+    "gates": 285822,
+    "t_depth": 7144,
+    "depth": 46348
+   },
+   "qiskit": {
+    "width": 262,
+    "cx": 141028,
+    "t": 52870,
+    "clifford_1q": 91924,
+    "measurements": 12884,
+    "gates": 285822,
+    "t_depth": 7144,
+    "depth": 46348
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 253,
+    "cx": 191608,
+    "t": 75350,
+    "clifford_1q": 131264,
+    "measurements": 18504,
+    "gates": 398222,
+    "t_depth": 29058,
+    "depth": 232422
+   },
+   "qiskit": {
+    "width": 253,
+    "cx": 191608,
+    "t": 75350,
+    "clifford_1q": 131264,
+    "measurements": 18504,
+    "gates": 398222,
+    "t_depth": 29058,
+    "depth": 232422
+   },
+   "match": true
+  }
+ },
+ "grain128": {
+  "S0": {
+   "ours": {
+    "width": 659,
+    "cx": 110400,
+    "t": 105980,
+    "clifford_1q": 31122,
+    "measurements": 0,
+    "gates": 247502,
+    "t_depth": 29642,
+    "depth": 79647
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 110400,
+    "t": 105980,
+    "clifford_1q": 31122,
+    "measurements": 0,
+    "gates": 247502,
+    "t_depth": 29642,
+    "depth": 79647
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 531,
+    "cx": 110144,
+    "t": 105980,
+    "clifford_1q": 31122,
+    "measurements": 0,
+    "gates": 247246,
+    "t_depth": 29642,
+    "depth": 79646
+   },
+   "qiskit": {
+    "width": 531,
+    "cx": 110144,
+    "t": 105980,
+    "clifford_1q": 31122,
+    "measurements": 0,
+    "gates": 247246,
+    "t_depth": 29642,
+    "depth": 79646
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 531,
+    "cx": 98820,
+    "t": 93240,
+    "clifford_1q": 27900,
+    "measurements": 0,
+    "gates": 219960,
+    "t_depth": 29153,
+    "depth": 78619
+   },
+   "qiskit": {
+    "width": 531,
+    "cx": 98820,
+    "t": 93240,
+    "clifford_1q": 27900,
+    "measurements": 0,
+    "gates": 219960,
+    "t_depth": 29153,
+    "depth": 78619
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 531,
+    "cx": 95388,
+    "t": 90006,
+    "clifford_1q": 26976,
+    "measurements": 0,
+    "gates": 212370,
+    "t_depth": 28917,
+    "depth": 78523
+   },
+   "qiskit": {
+    "width": 531,
+    "cx": 95388,
+    "t": 90006,
+    "clifford_1q": 26976,
+    "measurements": 0,
+    "gates": 212370,
+    "t_depth": 28917,
+    "depth": 78523
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 530,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 4414,
+    "depth": 36502
+   },
+   "qiskit": {
+    "width": 530,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 4414,
+    "depth": 36502
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 530,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 4414,
+    "depth": 36502
+   },
+   "qiskit": {
+    "width": 530,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 4414,
+    "depth": 36502
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 746,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 1306,
+    "depth": 13078
+   },
+   "qiskit": {
+    "width": 746,
+    "cx": 110016,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 212474,
+    "t_depth": 1306,
+    "depth": 13078
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 842,
+    "cx": 128416,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 230874,
+    "t_depth": 734,
+    "depth": 13307
+   },
+   "qiskit": {
+    "width": 842,
+    "cx": 128416,
+    "t": 36800,
+    "clifford_1q": 65658,
+    "measurements": 9200,
+    "gates": 230874,
+    "t_depth": 734,
+    "depth": 13307
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 5095,
+    "cx": 79257,
+    "t": 18924,
+    "clifford_1q": 34375,
+    "measurements": 4731,
+    "gates": 132556,
+    "t_depth": 117,
+    "depth": 5090
+   },
+   "qiskit": {
+    "width": 5095,
+    "cx": 79257,
+    "t": 18924,
+    "clifford_1q": 34375,
+    "measurements": 4731,
+    "gates": 132556,
+    "t_depth": 117,
+    "depth": 5090
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 397,
+    "cx": 108578,
+    "t": 104414,
+    "clifford_1q": 31636,
+    "measurements": 0,
+    "gates": 244628,
+    "t_depth": 29652,
+    "depth": 79679
+   },
+   "qiskit": {
+    "width": 397,
+    "cx": 108578,
+    "t": 104414,
+    "clifford_1q": 31636,
+    "measurements": 0,
+    "gates": 244628,
+    "t_depth": 29652,
+    "depth": 79679
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 400,
+    "cx": 109234,
+    "t": 37854,
+    "clifford_1q": 65388,
+    "measurements": 8938,
+    "gates": 212476,
+    "t_depth": 4556,
+    "depth": 36744
+   },
+   "qiskit": {
+    "width": 400,
+    "cx": 109234,
+    "t": 37854,
+    "clifford_1q": 65388,
+    "measurements": 8938,
+    "gates": 212476,
+    "t_depth": 4556,
+    "depth": 36744
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 397,
+    "cx": 109234,
+    "t": 37854,
+    "clifford_1q": 65388,
+    "measurements": 8938,
+    "gates": 212476,
+    "t_depth": 15984,
+    "depth": 145603
+   },
+   "qiskit": {
+    "width": 397,
+    "cx": 109234,
+    "t": 37854,
+    "clifford_1q": 65388,
+    "measurements": 8938,
+    "gates": 212476,
+    "t_depth": 15984,
+    "depth": 145603
+   },
+   "match": true
+  }
+ },
+ "grain128aead": {
+  "S0": {
+   "ours": {
+    "width": 659,
+    "cx": 285300,
+    "t": 294812,
+    "clifford_1q": 85044,
+    "measurements": 0,
+    "gates": 665156,
+    "t_depth": 133171,
+    "depth": 338051
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 285300,
+    "t": 294812,
+    "clifford_1q": 85044,
+    "measurements": 0,
+    "gates": 665156,
+    "t_depth": 133171,
+    "depth": 338051
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 659,
+    "cx": 285300,
+    "t": 294812,
+    "clifford_1q": 85044,
+    "measurements": 0,
+    "gates": 665156,
+    "t_depth": 133171,
+    "depth": 338051
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 285300,
+    "t": 294812,
+    "clifford_1q": 85044,
+    "measurements": 0,
+    "gates": 665156,
+    "t_depth": 133171,
+    "depth": 338051
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 659,
+    "cx": 273808,
+    "t": 281988,
+    "clifford_1q": 81810,
+    "measurements": 0,
+    "gates": 637606,
+    "t_depth": 127348,
+    "depth": 324227
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 273808,
+    "t": 281988,
+    "clifford_1q": 81810,
+    "measurements": 0,
+    "gates": 637606,
+    "t_depth": 127348,
+    "depth": 324227
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 659,
+    "cx": 262620,
+    "t": 269892,
+    "clifford_1q": 78354,
+    "measurements": 0,
+    "gates": 610866,
+    "t_depth": 122406,
+    "depth": 311973
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 262620,
+    "t": 269892,
+    "clifford_1q": 78354,
+    "measurements": 0,
+    "gates": 610866,
+    "t_depth": 122406,
+    "depth": 311973
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 658,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 8592,
+    "depth": 67141
+   },
+   "qiskit": {
+    "width": 658,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 8592,
+    "depth": 67141
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 658,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 8592,
+    "depth": 67141
+   },
+   "qiskit": {
+    "width": 658,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 8592,
+    "depth": 67141
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 1044,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 3768,
+    "depth": 44107
+   },
+   "qiskit": {
+    "width": 1044,
+    "cx": 293716,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 589954,
+    "t_depth": 3768,
+    "depth": 44107
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 1143,
+    "cx": 347352,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 643590,
+    "t_depth": 1995,
+    "depth": 42836
+   },
+   "qiskit": {
+    "width": 1143,
+    "cx": 347352,
+    "t": 107272,
+    "clifford_1q": 188966,
+    "measurements": 26818,
+    "gates": 643590,
+    "t_depth": 1995,
+    "depth": 42836
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 14035,
+    "cx": 201294,
+    "t": 54160,
+    "clifford_1q": 96020,
+    "measurements": 13540,
+    "gates": 351474,
+    "t_depth": 323,
+    "depth": 10580
+   },
+   "qiskit": {
+    "width": 14035,
+    "cx": 201294,
+    "t": 54160,
+    "clifford_1q": 96020,
+    "measurements": 13540,
+    "gates": 351474,
+    "t_depth": 323,
+    "depth": 10580
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 525,
+    "cx": 283734,
+    "t": 293246,
+    "clifford_1q": 85558,
+    "measurements": 0,
+    "gates": 662538,
+    "t_depth": 133238,
+    "depth": 338228
+   },
+   "qiskit": {
+    "width": 525,
+    "cx": 283734,
+    "t": 293246,
+    "clifford_1q": 85558,
+    "measurements": 0,
+    "gates": 662538,
+    "t_depth": 133238,
+    "depth": 338228
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 528,
+    "cx": 292934,
+    "t": 108326,
+    "clifford_1q": 188696,
+    "measurements": 26556,
+    "gates": 589956,
+    "t_depth": 8734,
+    "depth": 67382
+   },
+   "qiskit": {
+    "width": 528,
+    "cx": 292934,
+    "t": 108326,
+    "clifford_1q": 188696,
+    "measurements": 26556,
+    "gates": 589956,
+    "t_depth": 8734,
+    "depth": 67382
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 525,
+    "cx": 292934,
+    "t": 108326,
+    "clifford_1q": 188696,
+    "measurements": 26556,
+    "gates": 589956,
+    "t_depth": 43874,
+    "depth": 371702
+   },
+   "qiskit": {
+    "width": 525,
+    "cx": 292934,
+    "t": 108326,
+    "clifford_1q": 188696,
+    "measurements": 26556,
+    "gates": 589956,
+    "t_depth": 43874,
+    "depth": 371702
+   },
+   "match": true
+  }
+ },
+ "grain128aead_r2": {
+  "S0": {
+   "ours": {
+    "width": 659,
+    "cx": 225204,
+    "t": 233436,
+    "clifford_1q": 67504,
+    "measurements": 0,
+    "gates": 526144,
+    "t_depth": 104744,
+    "depth": 266217
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 225204,
+    "t": 233436,
+    "clifford_1q": 67504,
+    "measurements": 0,
+    "gates": 526144,
+    "t_depth": 104744,
+    "depth": 266217
+   },
+   "match": true
+  },
+  "S1": {
+   "ours": {
+    "width": 659,
+    "cx": 225204,
+    "t": 233436,
+    "clifford_1q": 67504,
+    "measurements": 0,
+    "gates": 526144,
+    "t_depth": 104744,
+    "depth": 266217
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 225204,
+    "t": 233436,
+    "clifford_1q": 67504,
+    "measurements": 0,
+    "gates": 526144,
+    "t_depth": 104744,
+    "depth": 266217
+   },
+   "match": true
+  },
+  "S2": {
+   "ours": {
+    "width": 659,
+    "cx": 213736,
+    "t": 220612,
+    "clifford_1q": 64240,
+    "measurements": 0,
+    "gates": 498588,
+    "t_depth": 98923,
+    "depth": 252450
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 213736,
+    "t": 220612,
+    "clifford_1q": 64240,
+    "measurements": 0,
+    "gates": 498588,
+    "t_depth": 98923,
+    "depth": 252450
+   },
+   "match": true
+  },
+  "S3": {
+   "ours": {
+    "width": 659,
+    "cx": 202548,
+    "t": 208516,
+    "clifford_1q": 60784,
+    "measurements": 0,
+    "gates": 471848,
+    "t_depth": 93980,
+    "depth": 240198
+   },
+   "qiskit": {
+    "width": 659,
+    "cx": 202548,
+    "t": 208516,
+    "clifford_1q": 60784,
+    "measurements": 0,
+    "gates": 471848,
+    "t_depth": 93980,
+    "depth": 240198
+   },
+   "match": true
+  },
+  "S4": {
+   "ours": {
+    "width": 658,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 6674,
+    "depth": 53044
+   },
+   "qiskit": {
+    "width": 658,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 6674,
+    "depth": 53044
+   },
+   "match": true
+  },
+  "S5": {
+   "ours": {
+    "width": 658,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 6674,
+    "depth": 53044
+   },
+   "qiskit": {
+    "width": 658,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 6674,
+    "depth": 53044
+   },
+   "match": true
+  },
+  "S6": {
+   "ours": {
+    "width": 1044,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 3054,
+    "depth": 35661
+   },
+   "qiskit": {
+    "width": 1044,
+    "cx": 231212,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 466168,
+    "t_depth": 3054,
+    "depth": 35661
+   },
+   "match": true
+  },
+  "S7": {
+   "ours": {
+    "width": 1143,
+    "cx": 273712,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 508668,
+    "t_depth": 1611,
+    "depth": 34629
+   },
+   "qiskit": {
+    "width": 1143,
+    "cx": 273712,
+    "t": 85000,
+    "clifford_1q": 149956,
+    "measurements": 21250,
+    "gates": 508668,
+    "t_depth": 1611,
+    "depth": 34629
+   },
+   "match": true
+  },
+  "S8": {
+   "ours": {
+    "width": 11251,
+    "cx": 158278,
+    "t": 43024,
+    "clifford_1q": 76498,
+    "measurements": 10756,
+    "gates": 277800,
+    "t_depth": 265,
+    "depth": 7690
+   },
+   "qiskit": {
+    "width": 11251,
+    "cx": 158278,
+    "t": 43024,
+    "clifford_1q": 76498,
+    "measurements": 10756,
+    "gates": 277800,
+    "t_depth": 265,
+    "depth": 7690
+   },
+   "match": true
+  },
+  "P": {
+   "ours": {
+    "width": 525,
+    "cx": 223638,
+    "t": 231870,
+    "clifford_1q": 68018,
+    "measurements": 0,
+    "gates": 523526,
+    "t_depth": 104811,
+    "depth": 266394
+   },
+   "qiskit": {
+    "width": 525,
+    "cx": 223638,
+    "t": 231870,
+    "clifford_1q": 68018,
+    "measurements": 0,
+    "gates": 523526,
+    "t_depth": 104811,
+    "depth": 266394
+   },
+   "match": true
+  },
+  "Wa": {
+   "ours": {
+    "width": 528,
+    "cx": 230430,
+    "t": 86054,
+    "clifford_1q": 149686,
+    "measurements": 20988,
+    "gates": 466170,
+    "t_depth": 6816,
+    "depth": 53286
+   },
+   "qiskit": {
+    "width": 528,
+    "cx": 230430,
+    "t": 86054,
+    "clifford_1q": 149686,
+    "measurements": 20988,
+    "gates": 466170,
+    "t_depth": 6816,
+    "depth": 53286
+   },
+   "match": true
+  },
+  "Wb": {
+   "ours": {
+    "width": 525,
+    "cx": 230430,
+    "t": 86054,
+    "clifford_1q": 149686,
+    "measurements": 20988,
+    "gates": 466170,
+    "t_depth": 35362,
+    "depth": 299552
+   },
+   "qiskit": {
+    "width": 525,
+    "cx": 230430,
+    "t": 86054,
+    "clifford_1q": 149686,
+    "measurements": 20988,
+    "gates": 466170,
+    "t_depth": 35362,
+    "depth": 299552
+   },
+   "match": true
+  }
+ },
+ "summary": {
+  "designs": 72,
+  "mismatches": 0,
+  "fields": [
+   "width",
+   "cx",
+   "t",
+   "clifford_1q",
+   "measurements",
+   "gates",
+   "t_depth",
+   "depth"
+  ]
+ },
+ "roundtrip": {
+  "file": "trivium_Wa.qasm.gz",
+  "qiskit_after_parse": {
+   "width": 381,
+   "cx": 80192,
+   "t": 27342,
+   "clifford_1q": 47222,
+   "measurements": 6502,
+   "gates": 154756,
+   "t_depth": 4768,
+   "depth": 41345
+  },
+  "match": true
+ }
+}

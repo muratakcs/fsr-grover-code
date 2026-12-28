@@ -1,0 +1,31 @@
+{
+ "width": 642,
+ "cx": 2231200,
+ "t": 54816,
+ "clifford_1q": 17375,
+ "measurements": 0,
+ "gates": 2303391,
+ "t_depth": 10214,
+ "depth": 733586,
+ "allocated": 642,
+ "n_ccx": 7452,
+ "n_and": 0,
+ "t_other": 2652,
+ "outputs": 90,
+ "swaps": 722844,
+ "parts": {},
+ "ands": 0,
+ "hoisted": 0,
+ "ands_per_batch": [],
+ "oracle_only": {
+  "width": 642,
+  "cx": 2230270,
+  "t": 53578,
+  "clifford_1q": 16137,
+  "measurements": 0,
+  "gates": 2299985,
+  "t_depth": 10069,
+  "depth": 733228,
+  "allocated": 642
+ }
+}

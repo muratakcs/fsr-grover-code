@@ -1,0 +1,6 @@
+trivium       : 5 external vectors OK
+grainv1       : 5 external vectors OK
+kreyvium      : 5 external vectors OK
+grain128      : 2 external vectors OK
+grain128aead  : 4 external vectors OK
+grain128aead_r2_ad0: 4 external vectors OK

@@ -1,0 +1,3 @@
+gadgets: AND (T-depth 1 and 2), measurement uncompute, Toffoli exact
+diffusion (k=6): andtree/tree/kg syntheses equal 2|s><s|-I
+Khattar-Gidney MCX (3..10 controls): exact phase oracle, ancillas clean

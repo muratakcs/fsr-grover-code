@@ -1,0 +1,584 @@
+{
+ "trivium": {
+  "CKB": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 7201666,
+    "iteration_runtime_ns": 430137600,
+    "search_log2_years": 13.52288212822017,
+    "code_distance": 43,
+    "logical_qubits": 1357,
+    "t_states_per_iteration": 32460,
+    "t_factories": 19,
+    "logical_depth": 25008
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1792714,
+    "iteration_runtime_ns": 210067200,
+    "search_log2_years": 12.488934796296832,
+    "code_distance": 21,
+    "logical_qubits": 1357,
+    "t_states_per_iteration": 32460,
+    "t_factories": 19,
+    "logical_depth": 25008
+   }
+  },
+  "S0": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 6480556,
+    "iteration_runtime_ns": 401654400,
+    "search_log2_years": 13.424038560722773,
+    "code_distance": 43,
+    "logical_qubits": 1162,
+    "t_states_per_iteration": 31136,
+    "t_factories": 19,
+    "logical_depth": 23352
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1652084,
+    "iteration_runtime_ns": 196156800,
+    "search_log2_years": 12.390091228799434,
+    "code_distance": 21,
+    "logical_qubits": 1162,
+    "t_states_per_iteration": 31136,
+    "t_factories": 20,
+    "logical_depth": 23352
+   }
+  },
+  "P": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 5212142,
+    "iteration_runtime_ns": 407468000,
+    "search_log2_years": 13.444770643348098,
+    "code_distance": 43,
+    "logical_qubits": 819,
+    "t_states_per_iteration": 31142,
+    "t_factories": 19,
+    "logical_depth": 23690
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1318198,
+    "iteration_runtime_ns": 198996000,
+    "search_log2_years": 12.41082331142476,
+    "code_distance": 21,
+    "logical_qubits": 819,
+    "t_states_per_iteration": 31142,
+    "t_factories": 19,
+    "logical_depth": 23690
+   }
+  },
+  "W": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 4637542,
+    "iteration_runtime_ns": 470282400,
+    "search_log2_years": 13.6516112211649,
+    "code_distance": 43,
+    "logical_qubits": 819,
+    "t_states_per_iteration": 27342,
+    "t_factories": 14,
+    "logical_depth": 27342
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1192758,
+    "iteration_runtime_ns": 229672800,
+    "search_log2_years": 12.617663889241562,
+    "code_distance": 21,
+    "logical_qubits": 819,
+    "t_states_per_iteration": 27342,
+    "t_factories": 15,
+    "logical_depth": 27342
+   }
+  },
+  "S7": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 6741704,
+    "iteration_runtime_ns": 458758400,
+    "search_log2_years": 13.615818454206922,
+    "code_distance": 43,
+    "logical_qubits": 1388,
+    "t_states_per_iteration": 26672,
+    "t_factories": 14,
+    "logical_depth": 26672
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1694616,
+    "iteration_runtime_ns": 224044800,
+    "search_log2_years": 12.581871122283584,
+    "code_distance": 21,
+    "logical_qubits": 1388,
+    "t_states_per_iteration": 26672,
+    "t_factories": 15,
+    "logical_depth": 26672
+   }
+  },
+  "S8": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 30664066,
+    "iteration_runtime_ns": 235089600,
+    "search_log2_years": 12.651294597649773,
+    "code_distance": 43,
+    "logical_qubits": 7857,
+    "t_states_per_iteration": 13668,
+    "t_factories": 14,
+    "logical_depth": 13668
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 7400274,
+    "iteration_runtime_ns": 114811200,
+    "search_log2_years": 11.617347265726435,
+    "code_distance": 21,
+    "logical_qubits": 7857,
+    "t_states_per_iteration": 13668,
+    "t_factories": 15,
+    "logical_depth": 13668
+   }
+  }
+ },
+ "kreyvium": {
+  "S0": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 21466560,
+    "iteration_runtime_ns": 565257600,
+    "search_log2_years": 37.91699236427005,
+    "code_distance": 57,
+    "logical_qubits": 1720,
+    "t_states_per_iteration": 33056,
+    "t_factories": 21,
+    "logical_depth": 24792
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3929840,
+    "iteration_runtime_ns": 287587200,
+    "search_log2_years": 36.94208334523288,
+    "code_distance": 29,
+    "logical_qubits": 1720,
+    "t_states_per_iteration": 33056,
+    "t_factories": 20,
+    "logical_depth": 24792
+   }
+  },
+  "P": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 19196108,
+    "iteration_runtime_ns": 577341600,
+    "search_log2_years": 37.94750906145336,
+    "code_distance": 57,
+    "logical_qubits": 1446,
+    "t_states_per_iteration": 33062,
+    "t_factories": 20,
+    "logical_depth": 25322
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3417132,
+    "iteration_runtime_ns": 293735200,
+    "search_log2_years": 36.97260004241619,
+    "code_distance": 29,
+    "logical_qubits": 1446,
+    "t_states_per_iteration": 33062,
+    "t_factories": 19,
+    "logical_depth": 25322
+   }
+  },
+  "W": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 15520636,
+    "iteration_runtime_ns": 669362400,
+    "search_log2_years": 38.16087139283803,
+    "code_distance": 57,
+    "logical_qubits": 1182,
+    "t_states_per_iteration": 29358,
+    "t_factories": 16,
+    "logical_depth": 29358
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 2765724,
+    "iteration_runtime_ns": 340552800,
+    "search_log2_years": 37.18596237380086,
+    "code_distance": 29,
+    "logical_qubits": 1182,
+    "t_states_per_iteration": 29358,
+    "t_factories": 15,
+    "logical_depth": 29358
+   }
+  },
+  "S7": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 18938584,
+    "iteration_runtime_ns": 645331200,
+    "search_log2_years": 38.10812365737429,
+    "code_distance": 57,
+    "logical_qubits": 1708,
+    "t_states_per_iteration": 28304,
+    "t_factories": 16,
+    "logical_depth": 28304
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3650456,
+    "iteration_runtime_ns": 328326400,
+    "search_log2_years": 37.13321463833712,
+    "code_distance": 29,
+    "logical_qubits": 1708,
+    "t_states_per_iteration": 28304,
+    "t_factories": 15,
+    "logical_depth": 28304
+   }
+  },
+  "S8": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 64111250,
+    "iteration_runtime_ns": 346353600,
+    "search_log2_years": 37.210329549129476,
+    "code_distance": 59,
+    "logical_qubits": 8625,
+    "t_states_per_iteration": 14676,
+    "t_factories": 16,
+    "logical_depth": 14676
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 15233010,
+    "iteration_runtime_ns": 170241600,
+    "search_log2_years": 36.185667494895206,
+    "code_distance": 29,
+    "logical_qubits": 8625,
+    "t_states_per_iteration": 14676,
+    "t_factories": 14,
+    "logical_depth": 14676
+   }
+  }
+ },
+ "grainv1": {
+  "S0": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 6530106,
+    "iteration_runtime_ns": 1991347200,
+    "search_log2_years": 15.733756757841746,
+    "code_distance": 43,
+    "logical_qubits": 897,
+    "t_states_per_iteration": 154368,
+    "t_factories": 21,
+    "logical_depth": 115776
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1418354,
+    "iteration_runtime_ns": 972518400,
+    "search_log2_years": 14.699809425918408,
+    "code_distance": 21,
+    "logical_qubits": 897,
+    "t_states_per_iteration": 154368,
+    "t_factories": 20,
+    "logical_depth": 115776
+   }
+  },
+  "P": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 5112390,
+    "iteration_runtime_ns": 1997160800,
+    "search_log2_years": 15.737962469766838,
+    "code_distance": 43,
+    "logical_qubits": 555,
+    "t_states_per_iteration": 154374,
+    "t_factories": 20,
+    "logical_depth": 116114
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1085350,
+    "iteration_runtime_ns": 975357600,
+    "search_log2_years": 14.704015137843502,
+    "code_distance": 21,
+    "logical_qubits": 555,
+    "t_states_per_iteration": 154374,
+    "t_factories": 19,
+    "logical_depth": 116114
+   }
+  },
+  "W": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 3765096,
+    "iteration_runtime_ns": 1296020000,
+    "search_log2_years": 15.114099956593053,
+    "code_distance": 43,
+    "logical_qubits": 552,
+    "t_states_per_iteration": 75350,
+    "t_factories": 15,
+    "logical_depth": 75350
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 957264,
+    "iteration_runtime_ns": 632940000,
+    "search_log2_years": 14.080152624669715,
+    "code_distance": 21,
+    "logical_qubits": 552,
+    "t_states_per_iteration": 75350,
+    "t_factories": 15,
+    "logical_depth": 75350
+   }
+  },
+  "S7": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 7433230,
+    "iteration_runtime_ns": 899078400,
+    "search_log2_years": 14.586530804658569,
+    "code_distance": 43,
+    "logical_qubits": 1575,
+    "t_states_per_iteration": 52272,
+    "t_factories": 14,
+    "logical_depth": 52272
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 1859550,
+    "iteration_runtime_ns": 439084800,
+    "search_log2_years": 13.55258347273523,
+    "code_distance": 21,
+    "logical_qubits": 1575,
+    "t_states_per_iteration": 52272,
+    "t_factories": 15,
+    "logical_depth": 52272
+   }
+  },
+  "S8": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 58146880,
+    "iteration_runtime_ns": 476424000,
+    "search_log2_years": 13.67032997106487,
+    "code_distance": 45,
+    "logical_qubits": 13960,
+    "t_states_per_iteration": 26468,
+    "t_factories": 14,
+    "logical_depth": 26468
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 15208720,
+    "iteration_runtime_ns": 243505600,
+    "search_log2_years": 12.702038830792208,
+    "code_distance": 23,
+    "logical_qubits": 13960,
+    "t_states_per_iteration": 26468,
+    "t_factories": 14,
+    "logical_depth": 26468
+   }
+  }
+ },
+ "grain128": {
+  "S0": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 19335216,
+    "iteration_runtime_ns": 1035576000,
+    "search_log2_years": 38.79044541027808,
+    "code_distance": 57,
+    "logical_qubits": 1392,
+    "t_states_per_iteration": 60560,
+    "t_factories": 21,
+    "logical_depth": 45420
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3378144,
+    "iteration_runtime_ns": 526872000,
+    "search_log2_years": 37.81553639124091,
+    "code_distance": 29,
+    "logical_qubits": 1392,
+    "t_states_per_iteration": 60560,
+    "t_factories": 20,
+    "logical_depth": 45420
+   }
+  },
+  "P": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 15336296,
+    "iteration_runtime_ns": 1047660000,
+    "search_log2_years": 38.80718256574759,
+    "code_distance": 57,
+    "logical_qubits": 852,
+    "t_states_per_iteration": 60566,
+    "t_factories": 20,
+    "logical_depth": 45950
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 2418024,
+    "iteration_runtime_ns": 533020000,
+    "search_log2_years": 37.832273546710425,
+    "code_distance": 29,
+    "logical_qubits": 852,
+    "t_states_per_iteration": 60566,
+    "t_factories": 19,
+    "logical_depth": 45950
+   }
+  },
+  "W": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 13376296,
+    "iteration_runtime_ns": 863071200,
+    "search_log2_years": 38.52756346085793,
+    "code_distance": 57,
+    "logical_qubits": 852,
+    "t_states_per_iteration": 37854,
+    "t_factories": 16,
+    "logical_depth": 37854
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 2210664,
+    "iteration_runtime_ns": 439106400,
+    "search_log2_years": 37.552654441820756,
+    "code_distance": 29,
+    "logical_qubits": 852,
+    "t_states_per_iteration": 37854,
+    "t_factories": 15,
+    "logical_depth": 37854
+   }
+  },
+  "S7": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 19328464,
+    "iteration_runtime_ns": 839040000,
+    "search_log2_years": 38.48682347051557,
+    "code_distance": 57,
+    "logical_qubits": 1768,
+    "t_states_per_iteration": 36800,
+    "t_factories": 16,
+    "logical_depth": 36800
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3751376,
+    "iteration_runtime_ns": 426880000,
+    "search_log2_years": 37.5119144514784,
+    "code_distance": 29,
+    "logical_qubits": 1768,
+    "t_states_per_iteration": 36800,
+    "t_factories": 15,
+    "logical_depth": 36800
+   }
+  },
+  "S8": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 76420066,
+    "iteration_runtime_ns": 446606400,
+    "search_log2_years": 37.5770878053926,
+    "code_distance": 59,
+    "logical_qubits": 10393,
+    "t_states_per_iteration": 18924,
+    "t_factories": 16,
+    "logical_depth": 18924
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 18258626,
+    "iteration_runtime_ns": 219518400,
+    "search_log2_years": 36.55242575115833,
+    "code_distance": 29,
+    "logical_qubits": 10393,
+    "t_states_per_iteration": 18924,
+    "t_factories": 15,
+    "logical_depth": 18924
+   }
+  }
+ },
+ "grain128aead": {
+  "S0": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 19981104,
+    "iteration_runtime_ns": 2981812800,
+    "search_log2_years": 40.31620166193309,
+    "code_distance": 59,
+    "logical_qubits": 1392,
+    "t_states_per_iteration": 168464,
+    "t_factories": 21,
+    "logical_depth": 126348
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 3378144,
+    "iteration_runtime_ns": 1465636800,
+    "search_log2_years": 39.29153960769882,
+    "code_distance": 29,
+    "logical_qubits": 1392,
+    "t_states_per_iteration": 168464,
+    "t_factories": 20,
+    "logical_depth": 126348
+   }
+  },
+  "P": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 18059592,
+    "iteration_runtime_ns": 2994320800,
+    "search_log2_years": 40.322240769198444,
+    "code_distance": 59,
+    "logical_qubits": 1116,
+    "t_states_per_iteration": 168470,
+    "t_factories": 21,
+    "logical_depth": 126878
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 2862072,
+    "iteration_runtime_ns": 1471784800,
+    "search_log2_years": 39.297578714964175,
+    "code_distance": 29,
+    "logical_qubits": 1116,
+    "t_states_per_iteration": 168470,
+    "t_factories": 19,
+    "logical_depth": 126878
+   }
+  },
+  "W": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 15119592,
+    "iteration_runtime_ns": 2556493600,
+    "search_log2_years": 40.09417838907552,
+    "code_distance": 59,
+    "logical_qubits": 1116,
+    "t_states_per_iteration": 108326,
+    "t_factories": 15,
+    "logical_depth": 108326
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 2654712,
+    "iteration_runtime_ns": 1256581600,
+    "search_log2_years": 39.06951633484125,
+    "code_distance": 29,
+    "logical_qubits": 1116,
+    "t_states_per_iteration": 108326,
+    "t_factories": 15,
+    "logical_depth": 108326
+   }
+  },
+  "S7": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 23940446,
+    "iteration_runtime_ns": 2531619200,
+    "search_log2_years": 40.080072389138444,
+    "code_distance": 59,
+    "logical_qubits": 2383,
+    "t_states_per_iteration": 107272,
+    "t_factories": 15,
+    "logical_depth": 107272
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 4785806,
+    "iteration_runtime_ns": 1244355200,
+    "search_log2_years": 39.055410334904174,
+    "code_distance": 29,
+    "logical_qubits": 2383,
+    "t_states_per_iteration": 107272,
+    "t_factories": 15,
+    "logical_depth": 107272
+   }
+  },
+  "S8": {
+   "qubit_gate_ns_e3": {
+    "physical_qubits": 218754894,
+    "iteration_runtime_ns": 1321504000,
+    "search_log2_years": 39.14219276654433,
+    "code_distance": 61,
+    "logical_qubits": 28407,
+    "t_states_per_iteration": 54160,
+    "t_factories": 15,
+    "logical_depth": 54160
+   },
+   "qubit_gate_ns_e4": {
+    "physical_qubits": 55324014,
+    "iteration_runtime_ns": 671584000,
+    "search_log2_years": 38.16565173936832,
+    "code_distance": 31,
+    "logical_qubits": 28407,
+    "t_states_per_iteration": 54160,
+    "t_factories": 14,
+    "logical_depth": 54160
+   }
+  }
+ }
+}

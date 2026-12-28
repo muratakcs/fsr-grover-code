@@ -1,0 +1,5 @@
+qiskit>=2.4,<3     # KG MCX blocks, baseline, exports (tested with 2.4.0 and 2.6.3; identical counts)
+matplotlib>=3.7    # figure generation
+qsharp>=1.0        # Microsoft resource estimator (physical estimates)
+qiskit-aer>=0.17      # end-to-end Grover runs (aer_grover.py)
+qiskit-qasm3-import   # optional: parse the exported OpenQASM 3 files

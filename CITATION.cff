@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fsr-grover-code: verified Grover oracles for feedback-shift-register stream ciphers"
+authors:
+  - family-names: Ak
+    given-names: Murat
+    affiliation: "Department of Computer Engineering, Akdeniz University, Antalya, Türkiye"
+  - family-names: Hanoymak
+    given-names: Turgut
+    affiliation: "Department of Mathematics, Van Yüzüncü Yıl University, Van, Türkiye"
+license: MIT
+repository-code: "https://github.com/muratakcs/fsr-grover-code"
+keywords: [Grover search, quantum cryptanalysis, Trivium, Grain, Kreyvium, resource estimation]

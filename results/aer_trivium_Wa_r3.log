@@ -1,0 +1,2 @@
+trivium Wa r=3 t=2 seed=1: P(secret)=0.945312 (ideal 0.945312) in 316s
+trivium Wa r=3 t=2 seed=2: P(secret)=0.945312 (ideal 0.945312) in 331s

@@ -1,0 +1,7 @@
+grain128_Wa_r3.json          r=3: 1 of 8 candidates match z* (planted key only)
+grain128aead_Wa_r3.json      r=3: 1 of 8 candidates match z* (planted key only)
+grainv1_Wa_r3.json           r=3: 1 of 8 candidates match z* (planted key only)
+kreyvium_Wa_r3.json          r=3: 1 of 8 candidates match z* (planted key only)
+trivium_S0_r3.json           r=3: 1 of 8 candidates match z* (planted key only)
+trivium_Wa_r3.json           r=3: 1 of 8 candidates match z* (planted key only)
+trivium_Wa_r4.json           r=4: 1 of 16 candidates match z* (planted key only)

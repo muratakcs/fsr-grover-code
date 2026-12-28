@@ -1,0 +1,7 @@
+Trivium/Kreyvium delta_u: {92: 69, 176: 66, 287: 66}
+trivium         : 201 dead nonlinear and 0 dead linear writes in clocks 1173..1241 (last output clock 1241); analytic 201 - OK
+kreyvium        : 201 dead nonlinear and 0 dead linear writes in clocks 1221..1289 (last output clock 1289); analytic 201 - OK
+grainv1         : 17 dead nonlinear and 16 dead linear writes in clocks 233..249 (last output clock 249); analytic 17 - OK
+grain128        : 33 dead nonlinear and 33 dead linear writes in clocks 361..393 (last output clock 393); analytic 33 - OK
+grain128aead    : 48 dead nonlinear and 34 dead linear writes in clocks 740..802 (last output clock 802)
+grain128aead_r2 : 48 dead nonlinear and 34 dead linear writes in clocks 596..658 (last output clock 658)

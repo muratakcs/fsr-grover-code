@@ -1,0 +1,302 @@
+{
+ "trivium/S0": {
+  "block": 30206,
+  "elem_serial": 30206,
+  "elem_readonly": 30206,
+  "tdepth": [
+   10020,
+   10020,
+   10020
+  ]
+ },
+ "trivium/P": {
+  "block": 30224,
+  "elem_serial": 30224,
+  "elem_readonly": 30224,
+  "tdepth": [
+   10028,
+   10028,
+   10028
+  ]
+ },
+ "trivium/Wa": {
+  "block": 41345,
+  "elem_serial": 45889,
+  "elem_readonly": 41033,
+  "tdepth": [
+   4768,
+   4768,
+   4768
+  ]
+ },
+ "trivium/Wb": {
+  "block": 112820,
+  "elem_serial": 125302,
+  "elem_readonly": 107449,
+  "tdepth": [
+   12686,
+   12686,
+   12686
+  ]
+ },
+ "trivium/S7": {
+  "block": 23315,
+  "elem_serial": 24925,
+  "elem_readonly": 24925,
+  "tdepth": [
+   1206,
+   1206,
+   1206
+  ]
+ },
+ "trivium/S8": {
+  "block": 791,
+  "elem_serial": 851,
+  "elem_readonly": 851,
+  "tdepth": [
+   42,
+   42,
+   42
+  ]
+ },
+ "kreyvium/S0": {
+  "block": 34050,
+  "elem_serial": 34050,
+  "elem_readonly": 34050,
+  "tdepth": [
+   10414,
+   10414,
+   10414
+  ]
+ },
+ "kreyvium/P": {
+  "block": 34080,
+  "elem_serial": 34080,
+  "elem_readonly": 34080,
+  "tdepth": [
+   10424,
+   10424,
+   10424
+  ]
+ },
+ "kreyvium/Wa": {
+  "block": 43423,
+  "elem_serial": 48170,
+  "elem_readonly": 43279,
+  "tdepth": [
+   5011,
+   5011,
+   5011
+  ]
+ },
+ "kreyvium/Wb": {
+  "block": 117836,
+  "elem_serial": 130838,
+  "elem_readonly": 112268,
+  "tdepth": [
+   13215,
+   13215,
+   13215
+  ]
+ },
+ "kreyvium/S7": {
+  "block": 26654,
+  "elem_serial": 28375,
+  "elem_readonly": 28375,
+  "tdepth": [
+   1270,
+   1270,
+   1270
+  ]
+ },
+ "kreyvium/S8": {
+  "block": 865,
+  "elem_serial": 930,
+  "elem_readonly": 930,
+  "tdepth": [
+   46,
+   46,
+   46
+  ]
+ },
+ "grainv1/S0": {
+  "block": 305840,
+  "elem_serial": 305840,
+  "elem_readonly": 305840,
+  "tdepth": [
+   117174,
+   117174,
+   117174
+  ]
+ },
+ "grainv1/P": {
+  "block": 305970,
+  "elem_serial": 305970,
+  "elem_readonly": 305970,
+  "tdepth": [
+   117224,
+   117224,
+   117224
+  ]
+ },
+ "grainv1/Wa": {
+  "block": 46348,
+  "elem_serial": 48097,
+  "elem_readonly": 45837,
+  "tdepth": [
+   7144,
+   7144,
+   6890
+  ]
+ },
+ "grainv1/Wb": {
+  "block": 232422,
+  "elem_serial": 253370,
+  "elem_readonly": 238917,
+  "tdepth": [
+   29058,
+   29058,
+   29058
+  ]
+ },
+ "grainv1/S7": {
+  "block": 34359,
+  "elem_serial": 36498,
+  "elem_readonly": 36476,
+  "tdepth": [
+   2109,
+   2109,
+   2107
+  ]
+ },
+ "grainv1/S8": {
+  "block": 12468,
+  "elem_serial": 12720,
+  "elem_readonly": 12720,
+  "tdepth": [
+   225,
+   225,
+   225
+  ]
+ },
+ "grain128/S0": {
+  "block": 79647,
+  "elem_serial": 79647,
+  "elem_readonly": 79647,
+  "tdepth": [
+   29642,
+   29642,
+   29642
+  ]
+ },
+ "grain128/P": {
+  "block": 79679,
+  "elem_serial": 79679,
+  "elem_readonly": 79679,
+  "tdepth": [
+   29652,
+   29652,
+   29652
+  ]
+ },
+ "grain128/Wa": {
+  "block": 36744,
+  "elem_serial": 38688,
+  "elem_readonly": 36963,
+  "tdepth": [
+   4556,
+   4556,
+   4556
+  ]
+ },
+ "grain128/Wb": {
+  "block": 145603,
+  "elem_serial": 160989,
+  "elem_readonly": 138618,
+  "tdepth": [
+   15984,
+   15984,
+   15984
+  ]
+ },
+ "grain128/S7": {
+  "block": 13307,
+  "elem_serial": 13923,
+  "elem_readonly": 13917,
+  "tdepth": [
+   734,
+   734,
+   734
+  ]
+ },
+ "grain128/S8": {
+  "block": 5090,
+  "elem_serial": 5200,
+  "elem_readonly": 5200,
+  "tdepth": [
+   117,
+   117,
+   117
+  ]
+ },
+ "grain128aead/S0": {
+  "block": 338051,
+  "elem_serial": 338051,
+  "elem_readonly": 338051,
+  "tdepth": [
+   133171,
+   133171,
+   133171
+  ]
+ },
+ "grain128aead/P": {
+  "block": 338228,
+  "elem_serial": 338228,
+  "elem_readonly": 338228,
+  "tdepth": [
+   133238,
+   133238,
+   133238
+  ]
+ },
+ "grain128aead/Wa": {
+  "block": 67382,
+  "elem_serial": 71391,
+  "elem_readonly": 69055,
+  "tdepth": [
+   8734,
+   8734,
+   8734
+  ]
+ },
+ "grain128aead/Wb": {
+  "block": 371702,
+  "elem_serial": 408604,
+  "elem_readonly": 361174,
+  "tdepth": [
+   43874,
+   43874,
+   43874
+  ]
+ },
+ "grain128aead/S7": {
+  "block": 42836,
+  "elem_serial": 45424,
+  "elem_readonly": 45424,
+  "tdepth": [
+   1995,
+   1995,
+   1995
+  ]
+ },
+ "grain128aead/S8": {
+  "block": 10580,
+  "elem_serial": 10936,
+  "elem_readonly": 10936,
+  "tdepth": [
+   323,
+   323,
+   323
+  ]
+ }
+}

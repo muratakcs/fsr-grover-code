@@ -1,0 +1,26 @@
+classical evaluator checks:
+  trivium      : 12 designs x 2 random key/IV pairs OK
+  kreyvium     : 12 designs x 2 random key/IV pairs OK
+full-size coherent oracle checks (lowered Clifford+T with measurements):
+  trivium       S0: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 0s)
+  trivium       S1: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 0s)
+  trivium       S2: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 0s)
+  trivium       S3: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 0s)
+  trivium       S4: phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  trivium       S5: phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  trivium       S6: phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  trivium       S7: phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  trivium       S8: phase on planted key OK, ancillas clean (3339 mid-circuit measurements, 1s)
+  trivium       Wa (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  trivium       Wb (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (6590 mid-circuit measurements, 1s)
+  kreyvium      S0: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  kreyvium      S1: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  kreyvium      S2: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  kreyvium      S3: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  kreyvium      S4: phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)
+  kreyvium      S5: phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)
+  kreyvium      S6: phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)
+  kreyvium      S7: phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)
+  kreyvium      S8: phase on planted key OK, ancillas clean (3543 mid-circuit measurements, 1s)
+  kreyvium      Wa (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)
+  kreyvium      Wb (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (6950 mid-circuit measurements, 1s)

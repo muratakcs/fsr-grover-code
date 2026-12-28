@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# tables and figures written by experiments.py
+output/
+
+# third-party code downloaded at run time (not redistributed)
+baselines/_cib_cells.py
+tests/external/_src/

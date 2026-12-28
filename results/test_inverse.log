@@ -1,0 +1,6 @@
+trivium         : same-clock conflicts 0; nonlinear events  3251; longest restoration path  1161; inverse T-depth (S7)  1164 - OK
+kreyvium        : same-clock conflicts 0; nonlinear events  3407; longest restoration path  1221; inverse T-depth (S7)  1224 - OK
+grainv1         : same-clock conflicts 0; nonlinear events   450; longest restoration path    38; inverse T-depth (S7)  1893 - OK
+grain128        : same-clock conflicts 0; nonlinear events   755; longest restoration path   121; inverse T-depth (S7)   619 - OK
+grain128aead    : same-clock conflicts 0; nonlinear events  1276; longest restoration path   249; inverse T-depth (S7)  1675 - OK
+grain128aead_r2 : same-clock conflicts 0; nonlinear events  1004; longest restoration path   201; inverse T-depth (S7)  1349 - OK

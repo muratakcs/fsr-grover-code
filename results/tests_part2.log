@@ -1,0 +1,26 @@
+classical evaluator checks:
+  grainv1      : 12 designs x 2 random key/IV pairs OK
+  grain128     : 12 designs x 2 random key/IV pairs OK
+full-size coherent oracle checks (lowered Clifford+T with measurements):
+  grainv1       S0: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 2s)
+  grainv1       S1: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 2s)
+  grainv1       S2: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 2s)
+  grainv1       S3: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 2s)
+  grainv1       S4: phase on planted key OK, ancillas clean (14596 mid-circuit measurements, 1s)
+  grainv1       S5: phase on planted key OK, ancillas clean (12954 mid-circuit measurements, 1s)
+  grainv1       S6: phase on planted key OK, ancillas clean (12952 mid-circuit measurements, 1s)
+  grainv1       S7: phase on planted key OK, ancillas clean (12936 mid-circuit measurements, 1s)
+  grainv1       S8: phase on planted key OK, ancillas clean (6531 mid-circuit measurements, 2s)
+  grainv1       Wa (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (12978 mid-circuit measurements, 1s)
+  grainv1       Wb (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (18568 mid-circuit measurements, 1s)
+  grain128      S0: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  grain128      S1: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  grain128      S2: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  grain128      S3: phase on planted key OK, ancillas clean (0 mid-circuit measurements, 1s)
+  grain128      S4: phase on planted key OK, ancillas clean (9074 mid-circuit measurements, 1s)
+  grain128      S5: phase on planted key OK, ancillas clean (9072 mid-circuit measurements, 1s)
+  grain128      S6: phase on planted key OK, ancillas clean (9074 mid-circuit measurements, 1s)
+  grain128      S7: phase on planted key OK, ancillas clean (9072 mid-circuit measurements, 1s)
+  grain128      S8: phase on planted key OK, ancillas clean (4605 mid-circuit measurements, 1s)
+  grain128      Wa (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (9074 mid-circuit measurements, 1s)
+  grain128      Wb (evaluator; AND-tree marker): phase on planted key OK, ancillas clean (9072 mid-circuit measurements, 1s)

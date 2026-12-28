@@ -1,0 +1,85 @@
+trivium       S0: W=  547 T=  54488 Td= 10020 D= 30206 (0.5s)
+trivium       S1: W=  467 T=  54488 Td= 10020 D= 30204 (0.5s)
+trivium       S2: W=  467 T=  50652 Td=  9924 D= 29014 (0.5s)
+trivium       S3: W=  467 T=  47838 Td=  9409 D= 27364 (0.5s)
+trivium       S4: W=  466 T=  26672 Td=  4678 D= 41239 (0.6s)
+trivium       S5: W=  466 T=  26672 Td=  4678 D= 41239 (0.6s)
+trivium       S6: W=  534 T=  26672 Td=  2412 D= 24521 (0.6s)
+trivium       S7: W=  657 T=  26672 Td=  1206 D= 23315 (0.4s)
+trivium       S8: W= 3840 T=  13668 Td=    42 D=   791 (0.3s)
+trivium       P: W=  381 T=  53498 Td= 10028 D= 30224 (0.7s)
+trivium       Wa: W=  381 T=  27342 Td=  4768 D= 41345 (0.6s)
+trivium       Wb: W=  381 T=  27342 Td= 12686 D=112820 (0.4s)
+kreyvium      S0: W=  819 T=  57848 Td= 10414 D= 34050 (0.4s)
+kreyvium      S1: W=  819 T=  57848 Td= 10414 D= 34050 (0.4s)
+kreyvium      S2: W=  691 T=  54180 Td= 10414 D= 32056 (0.4s)
+kreyvium      S3: W=  691 T=  51366 Td=  9898 D= 30371 (0.4s)
+kreyvium      S4: W=  690 T=  28304 Td=  4920 D= 43321 (0.5s)
+kreyvium      S5: W=  690 T=  28304 Td=  4920 D= 43321 (0.5s)
+kreyvium      S6: W=  690 T=  28304 Td=  2534 D= 27920 (0.5s)
+kreyvium      S7: W=  813 T=  28304 Td=  1270 D= 26654 (0.5s)
+kreyvium      S8: W= 4220 T=  14676 Td=    46 D=   865 (0.5s)
+kreyvium      P: W=  685 T=  56282 Td= 10424 D= 34080 (0.5s)
+kreyvium      Wa: W=  557 T=  29358 Td=  5011 D= 43423 (0.8s)
+kreyvium      Wb: W=  557 T=  29358 Td= 13215 D=117836 (0.6s)
+grainv1       S0: W=  419 T= 270144 Td=117174 D=305840 (1.9s)
+grainv1       S1: W=  339 T= 270144 Td=117174 D=305838 (1.9s)
+grainv1       S2: W=  339 T= 240044 Td=104377 D=273330 (1.5s)
+grainv1       S3: W=  339 T= 228858 Td= 99578 D=260942 (1.4s)
+grainv1       S4: W=  338 T=  58848 Td=  8252 D= 52429 (1.1s)
+grainv1       S5: W=  338 T=  52200 Td=  7020 D= 46180 (1.0s)
+grainv1       S6: W=  673 T=  52272 Td=  3650 D= 34117 (1.1s)
+grainv1       S7: W=  748 T=  52272 Td=  2109 D= 34359 (1.2s)
+grainv1       S8: W= 6862 T=  26468 Td=   225 D= 12468 (0.5s)
+grainv1       P: W=  254 T= 269154 Td=117224 D=305970 (1.4s)
+grainv1       Wa: W=  262 T=  52870 Td=  7144 D= 46348 (0.9s)
+grainv1       Wb: W=  253 T=  75350 Td= 29058 D=232422 (1.0s)
+grain128      S0: W=  659 T= 105980 Td= 29642 D= 79647 (0.9s)
+grain128      S1: W=  531 T= 105980 Td= 29642 D= 79646 (0.7s)
+grain128      S2: W=  531 T=  93240 Td= 29153 D= 78619 (0.5s)
+grain128      S3: W=  531 T=  90006 Td= 28917 D= 78523 (0.5s)
+grain128      S4: W=  530 T=  36800 Td=  4414 D= 36502 (0.5s)
+grain128      S5: W=  530 T=  36800 Td=  4414 D= 36502 (0.5s)
+grain128      S6: W=  746 T=  36800 Td=  1306 D= 13078 (0.5s)
+grain128      S7: W=  842 T=  36800 Td=   734 D= 13307 (0.6s)
+grain128      S8: W= 5095 T=  18924 Td=   117 D=  5090 (0.4s)
+grain128      P: W=  397 T= 104414 Td= 29652 D= 79679 (0.6s)
+grain128      Wa: W=  400 T=  37854 Td=  4556 D= 36744 (0.6s)
+grain128      Wb: W=  397 T=  37854 Td= 15984 D=145603 (0.6s)
+grain128aead  S0: W=  659 T= 294812 Td=133171 D=338051 (1.6s)
+grain128aead  S1: W=  659 T= 294812 Td=133171 D=338051 (1.6s)
+grain128aead  S2: W=  659 T= 281988 Td=127348 D=324227 (1.6s)
+grain128aead  S3: W=  659 T= 269892 Td=122406 D=311973 (1.6s)
+grain128aead  S4: W=  658 T= 107272 Td=  8592 D= 67141 (1.9s)
+grain128aead  S5: W=  658 T= 107272 Td=  8592 D= 67141 (1.9s)
+grain128aead  S6: W= 1044 T= 107272 Td=  3768 D= 44107 (2.1s)
+grain128aead  S7: W= 1143 T= 107272 Td=  1995 D= 42836 (1.9s)
+grain128aead  S8: W=14035 T=  54160 Td=   323 D= 10580 (1.1s)
+grain128aead  P: W=  525 T= 293246 Td=133238 D=338228 (2.0s)
+grain128aead  Wa: W=  528 T= 108326 Td=  8734 D= 67382 (1.8s)
+grain128aead  Wb: W=  525 T= 108326 Td= 43874 D=371702 (1.7s)
+CIB code not reachable (HTTPError); using cached measurement
+trivium CKB: {'width': 642, 'cx': 2231200, 't': 54816, 'clifford_1q': 17375, 'measurements': 0, 'gates': 2303391, 't_depth': 10214, 'depth': 733586, 'allocated': 642, 'n_ccx': 7452, 'n_and': 0, 't_other': 2652, 'outputs': 90, 'swaps': 722844, 'ands': 0, 'hoisted': 0}
+trivium: 15 trade-off points
+kreyvium: 15 trade-off points
+grainv1: 12 trade-off points
+grain128: 14 trade-off points
+grain128aead: 15 trade-off points
+trivium {'min': 26672, 'max': 26672, 'mean': 26672.0}
+kreyvium {'min': 28304, 'max': 28304, 'mean': 28304.0}
+grainv1 {'min': 52088, 'max': 52248, 'mean': 52159.6}
+grain128 {'min': 36792, 'max': 36800, 'mean': 36794.8}
+grain128aead {'min': 107256, 'max': 107272, 'mean': 107263.2}
+figure written
+/home/claude/work/fsr-grover/code/experiments.py:107: DeprecationWarning: The 'qsharp' package is deprecated and will be removed in a future release. Please use the 'qdk' package instead. See https://github.com/microsoft/qdk/wiki/Migrating-from-qsharp-to-qdk for migration guidance.
+  from qsharp.estimator import LogicalCounts, EstimatorParams
+/home/claude/work/fsr-grover/code/experiments.py:112: DeprecationWarning: This version of QRE is deprecated and will be removed in a future release. Please use the new version of QRE in qdk.qre. Refer to aka.ms/qdk.QREv3 for more information.
+  p = EstimatorParams()
+trivium {'CKB': (7201666, 13.5), 'S0': (6480556, 13.4), 'P': (5212142, 13.4), 'W': (4637542, 13.7), 'S7': (6741704, 13.6), 'S8': (30664066, 12.7)}
+kreyvium {'S0': (21466560, 37.9), 'P': (19196108, 37.9), 'W': (15520636, 38.2), 'S7': (18938584, 38.1), 'S8': (64111250, 37.2)}
+grainv1 {'S0': (6530106, 15.7), 'P': (5112390, 15.7), 'W': (3765096, 15.1), 'S7': (7433230, 14.6), 'S8': (58146880, 13.7)}
+grain128 {'S0': (19335216, 38.8), 'P': (15336296, 38.8), 'W': (13376296, 38.5), 'S7': (19328464, 38.5), 'S8': (76420066, 37.6)}
+grain128aead {'S0': (19981104, 40.3), 'P': (18059592, 40.3), 'W': (15119592, 40.1), 'S7': (23940446, 40.1), 'S8': (218754894, 39.1)}
+comparison trivium {'S0': (547, 7452, 30516, 9972), 'P': (381, 7452, 30519, 9964), 'Wa': (381, 6502, 26719, 4706), 'Wb': (381, 6502, 26719, 12624), 'S7': (657, 6502, 26360, 1200), 'S8': (3840, 3251, 13356, 36), 'W': (381, 6502, 26719, 4706)}
+comparison grainv1 {'S0': (419, 38260, 153748, 117127), 'P': (254, 38260, 153751, 117146), 'Wa': (262, 12884, 52247, 7066), 'Wb': (253, 18504, 74727, 28980), 'S7': (748, 12902, 51960, 2103), 'S8': (6862, 6451, 26156, 219), 'W': (253, 18504, 74727, 28980)}
+comparison grain128aead_r2 {'S0': (659, 32824, 132388, 104694), 'P': (525, 32824, 132391, 104729), 'Wa': (528, 20988, 85047, 6734), 'Wb': (525, 20988, 85047, 35280), 'S7': (1143, 20988, 84496, 1601), 'S8': (11251, 10494, 42520, 255), 'W': (525, 20988, 85047, 35280)}

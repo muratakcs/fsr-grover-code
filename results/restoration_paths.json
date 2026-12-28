@@ -1,0 +1,38 @@
+{
+ "trivium": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 3251,
+  "longest_restoration_path": 1161,
+  "inverse_t_depth_S7": 1164
+ },
+ "kreyvium": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 3407,
+  "longest_restoration_path": 1221,
+  "inverse_t_depth_S7": 1224
+ },
+ "grainv1": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 450,
+  "longest_restoration_path": 38,
+  "inverse_t_depth_S7": 1893
+ },
+ "grain128": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 755,
+  "longest_restoration_path": 121,
+  "inverse_t_depth_S7": 619
+ },
+ "grain128aead": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 1276,
+  "longest_restoration_path": 249,
+  "inverse_t_depth_S7": 1675
+ },
+ "grain128aead_r2": {
+  "same_clock_conflicts": 0,
+  "nonlinear_events": 1004,
+  "longest_restoration_path": 201,
+  "inverse_t_depth_S7": 1349
+ }
+}

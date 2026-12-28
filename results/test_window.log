@@ -1,0 +1,6 @@
+trivium         : analytic window 82 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=82 and 10/10 at B*+1
+kreyvium        : analytic window 82 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=82 and 10/10 at B*+1
+grainv1         : analytic window 16 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=16 and 10/10 at B*+1
+grain128        : analytic window 33 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=33 and 10/10 at B*+1
+grain128aead    : analytic window 33 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=33 and 10/10 at B*+1
+grain128aead_r2 : analytic window 33 is tight for the no-intervening-write rule; forced hoisting fails in 0/10 runs at B*=33 and 10/10 at B*+1
